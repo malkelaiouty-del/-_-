@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار الإنجازات الوطنية</title>
+    <style>
+        :root { --red: #ce1126; --black: #000; --white: #fff; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f0f2f5; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; }
+        .quiz-container { background: var(--white); padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); width: 90%; max-width: 500px; text-align: center; }
+        h2 { color: var(--red); margin-bottom: 20px; }
+        .q-text { font-size: 1.4rem; font-weight: bold; margin-bottom: 20px; color: #333; }
+        .options { display: grid; gap: 12px; }
+        .btn { padding: 15px; border: 2px solid #eee; border-radius: 12px; background: #fff; cursor: pointer; font-size: 1.1rem; transition: 0.3s; font-family: inherit; }
+        .btn:hover { border-color: var(--red); background: #fff5f5; transform: scale(1.02); }
+        #result-screen { display: none; }
+        .score-num { font-size: 3rem; color: var(--red); font-weight: bold; margin: 10px 0; }
+        .back-home { margin-top: 25px; display: inline-block; color: #777; text-decoration: none; font-weight: bold; border-bottom: 2px solid #777; }
+    </style>
+</head>
+
+<body>
+<div class="quiz-container">
+    <div id="quiz-screen">
+        <h2>أثبت إنك مواطن مطلع 🇪🇬</h2>
+        <div class="q-text" id="questionText">جاري تحميل السؤال...</div>
+        <div class="options" id="optionsContainer"></div>
+    </div>
+
+    <div id="result-screen">
+        <h1>🏁</h1>
+        <h2>انتهى الاختبار!</h2>
+        <div class="score-num" id="scoreValue">0</div>
+        <p id="feedbackText" style="font-size: 1.2rem;"></p>
+        <a href="home1.html" class="back-home">العودة للرئيسية</a>
+    </div>
+</div>
+
+<script>
+    const myQuestions = [
+        { 
+            q: "ما هو أطول برج في أفريقيا ويقع في قلب العاصمة الإدارية؟", 
+            options: ["برج القاهرة", "البرج الأيقوني", "برج ماسبيرو"], 
+            correct: 1 
+        },
+        { 
+            q: "تم حفر قناة السويس الجديدة في زمن قياسي مدته...", 
+            options: ["سنة واحدة", "3 سنوات", "5 سنوات"], 
+            correct: 0 
+        },
+        { 
+            q: "مبادرة حياة كريمة تهدف بالأساس لتطوير...", 
+            options: ["المطارات الدولية", "الريف المصري", "المدن الساحلية"], 
+            correct: 1
+        },
+        { 
+            q: "ما هو المشروع القومي الذي يهدف إلى تحويل مصر إلى مركز لوجستي عالمي؟", 
+            options: ["المشروع القومي للطرق", "المشروع القومي للموانئ", "المشروع القومي للسكك الحديدية"], 
+            correct: 1 
+        },
+        { 
+            q: "ما هو الهدف الرئيسي من مشروع المليون وحدة سكنية؟", 
+            options: ["توفير مساكن للشباب", "زيادة السياحة", "تحسين البنية التحتية"], 
+            correct: 0 
+        }
+    ];
+
+    let currentIndex = 0;
+    let score = 0;
+
+    function loadQuestion() {
+        const currentQ = myQuestions[currentIndex];
+        document.getElementById("questionText").innerText = currentQ.q;
+        const container = document.getElementById("optionsContainer");
+        container.innerHTML = "";
+        currentQ.options.forEach((opt, index) => {
+            const btn = document.createElement("button");
+            btn.className = "btn";
+            btn.innerText = opt;
+            btn.onclick = () => checkAnswer(index);
+            container.appendChild(btn);
+        });
+    }
+function checkAnswer(idx) {
+        if(idx === myQuestions[currentIndex].correct) score++;
+        
+        currentIndex++;
+        if(currentIndex < myQuestions.length) {
+            loadQuestion();
+        } else {
+            showResults();
+        }
+    }
+    function showResults() {
+        document.getElementById("quiz-screen").style.display = "none";
+        document.getElementById("result-screen").style.display = "block";
+        document.getElementById("scoreValue").innerText = score + " / " + myQuestions.length;
+const feedback = document.getElementById("feedbackText");
+        if(score === myQuestions.length) feedback.innerText = "ممتاز !!انت مواطن مخلص🌟";
+        else if(score >= 3) feedback.innerText = "أداء رائع! بلدك تفتخر بك 🇪🇬";
+        else feedback.innerText = "حاول مرة أخرى، المعرفة هي القوة!";
+    }
+    loadQuestion();
+</script>
+
+</body>
+</html>

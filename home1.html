@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصر تستطيع | الجمهورية الجديدة</title>
+    <style>
+
+        
+.navbar {
+  background-color: #fdfbfb;
+  display: flex;
+  direction: rtl; 
+  padding: 10px;
+}
+
+.navbar a, .dropbtn {
+  color: rgb(11, 11, 11);
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: none;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  display: block;
+  text-align: right;
+  font-size:small ;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: #555;
+}
+
+        .dropbtn {
+           width: 100%;
+            padding: 15px; 
+            background-color: #636567; 
+            border: none;
+            border-radius: 3px; 
+            color: white;
+            font-size: 18px; 
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+            margin-top: 15px;
+}
+
+.loginBtn{
+           width: 20%;
+            padding: 15px; 
+            background-color: #000509; 
+            border: black;
+            border-radius: 3px; 
+            color: white;
+            font-size: 18px; 
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+            margin-top: 15px;
+            margin: 20px;
+}
+
+        button:hover {
+            background-color: #0056b3; 
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); 
+            transform: translateY(-2px);  
+}
+
+        button:active {
+            transform: translateY(0);
+}
+        :root {
+            --maincolor-red: #ce1126; 
+            --black-section: #000000;
+            --backG: #f4f4f4;
+            --card-color: #ffffff; 
+            --textColor: #050404;
+        }
+        .dark-mode {
+            --backG: #121212;
+            --card-color: #1e1e1e; 
+            --textColor: #e0e0e0;
+            --black-section: #000000;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; background-color: var(--backG); color: var(--textColor);
+            transition: 0.3s; line-height: 1.6; overflow-x: hidden;
+        }
+
+        header {
+            background: var(--black-section); color: white; padding: 60px 20px;
+            text-align: center; border-bottom: 5px solid var(--maincolor-red);
+        }
+
+        .btn-mode {
+            background: var(--maincolor-red); color: white; border: none;
+            padding: 10px 20px; border-radius: 25px; cursor: pointer; font-weight: bold; margin-top: 15px;
+        }
+
+        .container { max-width: 1100px; margin: auto; padding: 20px; }
+        
+        .projects-grid {
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px; 
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--card-color); border-radius: 15px; overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1); transition: 0.3s;
+            cursor: pointer; text-decoration: none; color: inherit; display: block;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(206, 17, 38, 0.2); }
+
+        .card-img { 
+            height: 180px; background: #eee; display: flex; 
+            align-items: center; justify-content: center;
+        }
+
+        .card-content { padding: 20px; }
+        .card-content h3 { margin: 0 0 10px 0; color: var(--maincolor-red); }
+        .card-content p { font-size: 0.95rem; color: #666; margin-bottom: 15px; }
+
+        .reveal { opacity: 0; transform: translateY(30px); transition: 0.6s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        footer { text-align: center; padding: 40px; background: var(--black-section); color: white; margin-top: 50px; }
+        .btn-prev { background-color: #ffffff; color: rgb(0, 0, 0); border: radius 10px;border-color: #ce1126;border-style:solid; padding: 12px 35px;
+            border-radius: 5px;
+            font-size: 1.1rem;}
+
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+  <a href="index.html">الرئيسية</a>
+
+  <div class="dropdown">
+    <button class="dropbtn">الوزارات ▾</button>
+    <div class="dropdown-content">
+      <a href="https://www.cabinet.gov.eg/"
+      target="_blank"> رئاسة مجلس الوزراء</a>
+      <a href="https://www.mfa.gov.eg/"
+      target="_blank"> وزارة الخارجية </a>
+      <a href="https://moi.gov.eg/"
+      target="_blank"> وزارة الداخلية</a>
+      <a href="https://www.mcit.gov.eg/"
+      target="_blank">  وزارة الاتصالات و تكنولوجيا المعلومات</a>
+      <a href="https://moe.gov.eg/"
+      target="_blank"> وزارة التربية و التعليم</a>
+      <a href="https://mohesr.gov.eg/ar/"
+      target="_blank"> وزارة التعليم العالي و البحث العلمي</a>
+      <a href="https://www.mohp.gov.eg/"
+      target="_blank"> وزارة الصحة و السكان</a>
+      <a href="https://mota.gov.eg/ar/"
+      target="_blank"> وزارة السياحة و الاثار</a>
+      <a href="https://mof.gov.eg/"
+      target="_blank"> وزارة المالية</a>
+      <a href="https://www.moss.gov.eg/"
+      target="_blank"> وزارة التضامن الاجتماعي</a>
+      <a href="https://mhuc.gov.eg/"
+      target="_blank"> وزارة الاسكان و المرافق و المجتمعات العمرانية </a>
+
+    </div>
+  </div>
+
+  <a href="contactWithUs.html">اتصل بنا</a>
+</nav>
+
+<header>
+    <h1>مصر تستطيع: إنجازات الجمهورية الجديدة</h1>
+    <p>موقع تفاعلي يستعرض إنجازات السيد الرئيس عبد الفتاح السيسي</p>
+    <button class="btn-mode" onclick="toggleMode()">تبديل الوضع 🌙/☀️</button>
+</header>
+<a href="logInPage.html">
+    <button class="loginBtn">تسجيل الدخول</button></a>
+<a href="goals.html" class="btn btn-prev">العودة للاهداف</a>
+<div class="container">
+    <h2 style="text-align: center; margin-top: 30px;">قائمة المشروعات القومية</h2>
+    
+    <div class="projects-grid">
+        <a href="capital.html" class="card reveal">
+            <div class="card-img">
+              <img src="https://th.bing.com/th/id/R.2861fd1ad41e5aaaa59e020d0f67fd53?rik=SWMWy0Ueh4D7qA&pid=ImgRaw&r=0" alt="العاصمة الادارية" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>العاصمة الإدارية الجديدة</h3>
+                <p>العاصمة الادارية الجديدة هي مدينة ذكية جديدة، تعد من أجدد المشروعات الاستثمارية الخاصة بالتطوير العقاري في مصر.
+
+من المتوقع أن ينمو هذا المشروع البنائي الضخم من 18 مليون نسمة إلى 40 مليون نسمة بحلول عام 2050، وهو المشروع الذي من شأنه إدخال مفهوم جديد لطبيعة الحياة السكنية بمصر.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="canal.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://static.africa-press.net/egypt/sites/4/2022/07/postQueueImg_8-62c2ffc81db53-1536x960.jpg" alt="قناة السويس الجديدة" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>قناة السويس الجديدة</h3>
+                <p>في 5 أغسطس 2014 أعلن الرئيس عبد الفتاح السيسي عن البدء فعلياً في إنشاء مجرى ملاحي جديد لقناة السويس وتعميق المجرى الملاحي الحالي وتنمية محور قناة السويس بالكامل، بهدف تعظيم دور إقليم قناة السويس كمركز لوجستي وصناعي عالمي متكامل اقتصادياً وعمرانياً ومتزن بيئياً، ويسعى إلى جعل الإقليم محوراً مستداماً ينافس عالمياً في مجال الخدمات اللوجستية والصناعات المتطورة والتجارة والسياحة.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+<a href="toshka.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://th.bing.com/th/id/R.81bb636cc79c5a0dfeafb3cf182026d2?rik=x9mU%2bDpHLLjeaw&pid=ImgRaw&r=0" alt="توشكى الخير" style="width:100%;height:100%; object-fit: cover;">
+            </div>
+            <div class="card-content">
+                <h3>مشروع توشكى الخير</h3>
+                <p>يستهدف المشروع استصلاح مساحة تبلغ 540 ألف فدان قابلة للزيادة. - يربط المشروع بين الواحات في مصر "الخارجة والداخلة وسيوة والبحرين". - سيتم إنشاء أكبر مزارع للنخيل في العالم بتوشكى للاستهلاك المحلي والتصدير. - يستهدف المشروع زراعة 2.3 مليون نخلة على مساحة 37 ألف فدان.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="delta1.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://alkararr.com/wp-content/uploads/2022/10/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-e1653397595804.jpg" alt="الدلتا الجديدة" style="width:100%;height:100%; object-fit: cover;">
+            </div>
+            <div class="card-content">
+                <h3>مشروع الدلتا الجديدة</h3>
+                <p>مشروع الدلتا الجديدة هو أحد المشروعات الزراعية العملاقة في مصر لاستصلاح أراضي جديدة بالصحراء الغربية بالقرب من الساحل الشمالي الغربي تتراوح مساحتها الإجمالية الموزعة على عدة مشاريع ما بين 2.2 إلى 2.8 مليون فدان لتضيف 15% مساحة منزرعة جديدة لمصر تستغل لتحقيق الأمن الغذائي.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="water.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://www.presidency.eg/media/164792/%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A8%D9%82%D8%B1-card-final-27-9-2021-copyjpg-2.jpg-2" alt="محطة بحر البقر" style="width:100%;height:100%; object-fit: cover;">
+            </div>
+            <div class="card-content">
+                <h3>محطة بحر البقر</h3>
+                <p>أكبر محطة لمعالجة مياه الصرف الزراعي في العالم وتعد الأضخم من نوعها، وتقع على بعد ١٠ كيلو متر جنوب أنفاق بورسعيد في سيناء وشمال مدينة القنطرة شرق بحوالي ١٧ كيلو متر وتعد من أهم مشروعات برنامج تنمية شبه جزيرة سيناء وتعظيم مواردها الطبيعية حيث ستساهم في استصلاح ٤٥٦ ألف فدان من خلال إعادة تدوير وتشغيل مياه الصرف الزراعي والصناعي والصرف الصحي التي سيتم تحويلها من الضفة الغربية إلى الضفة الشرقية أسفل قناة السويس، وبعد المعالجة سيتم تصريفها في قناة الشيخ جابر.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="life.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://www.firstbankeg.com/UserFiles/NewsSizes/1920/2023/01/24/11445.jpg?230124111705" alt="مبادرة حياة كريمة" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>مبادرة حياة كريمة</h3>
+                <p>تم تدشين مؤسسة حياة كريمة بقرار رقم 902 لسنة 2019 بعد إطلاق السيد الرئيس عبد الفتاح السيسي لمبادرة حياة كريمة لتكون المظلة الرسمية لعمل الشباب المتطوع في المبادرة لمتابعة المشروع، وتوطين أهداف التنمية المستدامة والتي تهدف إلى إيجاد تدخلات فاعلة نحو أحد أهم القضايا المجتمعية والمتمثلة في توفير الحد الأدنى من الحياة الكريمة لسكان المجتمعات الأكثر احتياجا في المناطق الفقيرة والعشوائيات الحضرية غير المخططة والمناطق البديلة للعشوائيات غير الآمنة والقرى الفقيرة على مستوي الجمهورية; سعيا للقضاء على الفقر المدقع.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="roads.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://gate.ahram.org.eg/Media/News/2021/10/26/19_2021-637708466135204351-520.jpg" alt="شبكة الطرق والكباري" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>شبكة الطرق والكباري</h3>
+                <p>شهد الرئيس عبد الفتاح السيسي، رئيس الجمهورية القائد الأعلى للقوات المسلحة، افتتاح عدد من المشروعات القومية الكبرى في مجال الطرق والكباري والمحاور المرورية تضمنت افتتاح محور "تحيا مصر" لربط شرق القاهرة بغربها الذى يضم ١٢ كوبري معلق منها كوبري "جزيرة الوراق " وكوبري "النيل الغربي" وكباري "منطقة شبرا" وكوبري "تقاطع الدائري" والمرحلة الثانية من محور روض الفرج الذى يضم كوبري " تحيا مصر روض الفرج المُلجّم" أعرض كباري العالم، وتطوير وتوسعة "محور المشير" وإنشاء طريق "امتداد محور المشير" وكوبري "الشهيد المقدم أحمد أبو النجا" وكوبري "الشهيد النقيب أحمد حافظ شوشة.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="health.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://media.altreeq.com/img/23/07/03/422565.jpg" alt="مبادرة 100 مليون صحة" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>مبادرة 100 مليون صحة</h3>
+                <p>مبادرة "100 مليون صحة" هي واحدة من أبرز المشاريع الصحية التي أطلقتها الدولة المصرية تحت رعاية الرئيس عبدالفتاح السيسي، بهدف تحسين صحة المواطنين في مختلف أنحاء البلاد تهدف المبادرة إلى تقديم الرعاية الطبية المجانية للكشف المبكر عن الأمراض المزمنة والوراثية، وتوفير العلاج المناسب لها، بالإضافة إلى تعزيز الوعي الصحي بين المواطنين.</p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="moneyy.html" class="card reveal">
+            <div class="card-img">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.vj5zx5wPfBy_rsuZ2mzgDAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="برنامج تكافل و كرامة" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>برنامج تكافل و كرامة.</h3>
+                <p>هو برنامج للمساعدات النقدية المشروطة يقدم مساعدات للأسر الفقيرة والأكثر احتياجًا، وذلك عن طريق الاستهداف الموضوعي للأسر التي لديها مؤشرات اقتصادية واجتماعية منخفضة تحول دون إشباع احتياجاتها الأساسية وكفالة حقوق أطفالها الصحية والتعليمية، هذا بالإضافة إلى مد شبكة الحماية لتشمل الفئات التي ليس لديها القدرة على العمل والإنتاج مثل كبار السن أو من هم لديهم عجز كلي أو إعاقة. </p>
+                <strong>إضغط للتفاصيل ←</strong>
+            </div>
+        </a>
+
+        <a href="quiz.html" class="card reveal" style="border: 2px dashed var(--black-section);">
+            <div class="card-img">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.BGkte_yfe7IL8HMFVxHR0wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="اختبار معلوماتك الوطنية" style="width:100%;height:100%;">
+            </div>
+            <div class="card-content">
+                <h3>اختبر معلوماتك الوطنية</h3>
+                <p>هل عرفت حجم الإنجازات؟ جرب الكويز التفاعلي الآن! و اعرف المزيد عن الإنجازات الوطنية.و مدى معرفتك بوطنك الحبيب مصر.</p>
+                <strong>ابدأ التحدي ←</strong>
+            </div>
+        </a>
+
+    </div>
+</div>
+
+<footer>
+    <p>تم البرمجة بواسطة الطالبة/ملك محمد سلامه العيوطي لمسابقة نعم نستطيع 2026</p>
+</footer>
+
+<script>
+    function toggleMode() {
+        document.body.classList.toggle('dark-mode');
+        const mode = document.body.classList.contains('dark-mode') ? 'dark' : 'light';
+        localStorage.setItem('theme', mode);
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    window.addEventListener("load", () => {
+        let savedName = localStorage.getItem("user_name");
+        if (savedName) {
+            const loginBtn = document.querySelector(".loginBtn");
+            if (loginBtn) {
+                loginBtn.innerText = "مرحباً، " + savedName;
+                loginBtn.style.backgroundColor = "#28a745"; 
+                loginBtn.style.color = "white";
+            }
+        }
+
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+        }
+    });
+</script>

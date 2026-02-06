@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل العاصمة الادارية الجديدة</title>
+    <style>
+        :root { 
+            --maincolor-red: #ce1126; 
+            --black-section: #000; 
+            --backG: #f4f4f4; 
+            --card-color: #ffffff;
+            --textColor: #050404;
+        }
+        
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            margin: 0; 
+            background: var(--backG); 
+            color: var(--textColor);
+            line-height: 1.8; 
+        }
+
+        .hero { 
+            background: var(--black-section); 
+            color: white; 
+            padding: 60px 20px; 
+            text-align: center; 
+            border-bottom: 5px solid var(--maincolor-red); 
+        }
+
+        .container { 
+            max-width: 800px; 
+            margin: -40px auto 50px; 
+            background: var(--card-color); 
+            padding: 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+        }
+        
+        .back-btn { 
+            display: inline-block; 
+            background: var(--maincolor-red); 
+            color: white; 
+            padding: 10px 20px; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            margin-bottom: 20px; 
+            font-weight: bold; 
+            transition: 0.3s; 
+        }
+        .back-btn:hover { background: #333; transform: scale(1.05); }
+
+        h1 { color: var(--maincolor-red); font-size: 2rem; }
+        
+        .main-img { 
+            width: 100%; 
+            border-radius: 15px; 
+            margin: 20px 0; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+        }
+        
+        .info-section { 
+            background: #fff5f5; 
+            border-right: 5px solid var(--maincolor-red); 
+            padding: 20px; 
+            border-radius: 10px; 
+            margin: 20px 0; 
+        }
+        
+        .features { list-style: none; padding: 0; }
+        .features li { 
+            background: var(--card-color); 
+            margin: 10px 0; 
+            padding: 15px; 
+            border-radius: 10px; 
+            border: 1px solid #eee; 
+            display: flex; 
+            align-items: center; 
+        }
+        .features li::before { content: "⭐"; margin-left: 10px; }
+
+        .video-box { 
+            position: relative; 
+            padding-bottom: 56.25%; 
+            height: 0; 
+            overflow: hidden; 
+            border-radius: 15px; 
+            margin-top: 30px; 
+        }
+        .video-box iframe { 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%; 
+        }
+        
+        footer { text-align: center; padding: 30px; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>تفاصيل مشروع الدلتا الجديدة</h1>
+        <p>بناء المستقبل بأيدي المصريين</p>
+    </div>
+
+    <div class="container">
+        <a href="home1.html" class="back-btn">← العودة للرئيسية</a>
+        <h1 id="title">مشروع الدلتا الجديدة</h1>
+        <div class="info-section">
+            <strong>عن المشروع:</strong>
+            <p id="description">مشروع الدلتا الجديدة يشمل مشروعي مستقبل مصر، وجنوب محور الضبعة:
+
+أ -مشروع مستقبل مصر:
+
+موقع المشروع:
+- يقع المشروع على امتداد طريق محور "روض الفرج –الضبعة" الجديد وهو الطريق الذي أنشئ ضمن المشروع القومي للطرق ويبعد ٣٠ دقيقة عن مدينة السادس من أكتوبر.
+
+مساحة المشروع:
+- مساحة المشروع ٥٠٠ ألف فدان.
+
+الموقف التنفيذي للمشروع:
+- تم الانتهاء من استزراع مساحة ٢٠٠ ألف فدان باستغلال المياه الجوفية المتاحة بالمنطقة، ويتوقع أن تصل إلى ٣٥٠ ألف فدان مع بداية عام ٢٠٢٢، باستخدام ١٦٠٠ جهاز ري محوري مطور على أن يتم زراعتها مرتين سنويا (في الموسم الصيفي والموسم الشتوي) حيث تنتج أجود المحاصيل الزراعية بإجمالي استثمارات ٥ مليارات جنيه.</p>
+        </div>
+
+        <img src="https://www.presidency.eg/media/153983/1-2-3jpg.jpg" alt="صورة المشروع" class="main-img">
+
+        <h3>أبرز نقاط القوة والتميز:</h3>
+        <ul class="features">
+            <li>زيادة المساحة الزراعية في مصر بنسبة ٢٥٪.</li>
+            <li>استصلاح ملايين الأفدنة وزراعتها بمحاصيل استراتيجية مثل القمح والذرة.</li>
+            <li>إنشاء صوامع ضخمة لتخزين الحبوب وتأمين احتياجات الدولة الغذائية. </li>   
+            <li> توفير آلاف فرص العمل للشباب.</li>
+            <li>تعزيز الأمن الغذائي لمصر.</li>
+            <li>إنشاء مدن متكاملة لاستيعاب النمو السكاني.</li>
+        </ul>
+        <p>لمعرفة المزيد عن المشروع يمكنكم زيارة الموقع الرسمي للمشروع من.<a href="https://www.bing.com/ck/a?!&&p=0bb4b09362c80f84cbfc3a772cb201583442e4f895bf8a6c22355ba357fdd144JmltdHM9MTc2OTU1ODQwMA&ptn=3&ver=2&hsh=4&fclid=12909dbd-9b1a-6afc-1e4c-8b1d9ac86b75&psq=+%d9%81%d9%88%d8%a7%d8%a6%d8%af+%d9%85%d8%b4%d8%b1%d9%88%d8%b9+%d8%a7%d9%84%d8%af%d9%84%d8%aa%d8%a7+%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9&u=a1aHR0cHM6Ly93d3cucHJlc2lkZW5jeS5lZy9hci8lRDglQTclRDklODQlRDklODUlRDglQjQlRDglQTclRDglQjElRDklOEElRDglQjktJUQ4JUE3JUQ5JTg0JUQ5JTgyJUQ5JTg4JUQ5JTg1JUQ5JThBJUQ4JUE5LyVEOCVBNSVEOSU4NiVEOCVCNCVEOCVBNyVEOCVBMS0lRDklODUlRDglQjQlRDglQjElRDklODglRDglQjktJUQ4JUE3JUQ5JTg0JUQ4JUFGJUQ5JTg0JUQ4JUFBJUQ4JUE3LSVEOCVBNyVEOSU4NCVEOCVBQyVEOCVBRiVEOSU4QSVEOCVBRiVEOCVBOTMxLTMtMjAyMS8"> هنا</a></p>
+
+
+        <h3>شاهد الفيديو التوضيحي:</h3>
+        <div class="video-box">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/z9REupd-wCk?si=oj556q2aUXx-QW0M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <footer>
+        <p>مسابقة نعم نستطيع 2026 - إعداد الطالبة ملك محمد سلامه العيوطي - مدرسة اللوزي ث بنات بدمياط</p>
+    </footer>
+</body>
+</html>

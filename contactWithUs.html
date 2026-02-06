@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اتصل بنا - مصر تستطيع</title>
+    <style>
+        :root { --primary: #000; --gold: #c5a059; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            display: flex;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            width: 800px;
+            max-width: 95%;
+        }
+        /* الجزء الجانبي للبيانات الوهمية */
+        .info-side {
+            background: var(--primary);
+            color: white;
+            padding: 40px;
+            width: 40%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .info-side h2 { color: var(--gold); margin-bottom: 20px; }
+        .contact-item { margin-bottom: 20px; font-size: 14px; }
+        .contact-item b { display: block; color: var(--gold); }
+
+        /* جزء الفورم */
+        .form-side { padding: 40px; width: 60%; }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-sizing: border-box;
+        }
+        .send-btn {
+            background: var(--primary);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .send-btn:hover { background: #333; transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="info-side">
+        <h2>بيانات التواصل</h2>
+        <div class="contact-item"><b>📍 العنوان:</b> الحي الحكومي، العاصمة الإدارية الجديدة، القاهرة.</div>
+        <div class="contact-item"><b>📞 الخط الساخن:</b> 19XXX (دعم تقني 24 ساعة)</div>
+        <div class="contact-item"><b>📧 البريد الإلكتروني:</b> support@egypt-can.gov.eg</div>
+        <div class="contact-item"><b>🕒 ساعات العمل:</b> الأحد - الخميس (8ص - 4م)</div>
+    </div>
+
+    <div class="form-side">
+        <h2 style="text-align: center;">أرسل لنا مقترحك</h2>
+        <form id="contactForm">
+            <input type="text" id="senderName" placeholder="الاسم الكامل" required>
+            <input type="email" placeholder="بريدك الإلكتروني" required>
+            <textarea id="message" rows="4" placeholder="كيف يمكننا تحسين الموقع؟" required></textarea>
+            <button type="submit" class="send-btn">إرسال الآن 🚀</button>
+        </form>
+        <a href="home1.html" style="display:block; text-align:center; margin-top:15px; color:#666; text-decoration:none;">العودة للرئيسية</a>
+    </div>
+</div>
+
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('senderName').value;
+        alert("رسالة من النظام: تم استلام مقترحك بنجاح يا " + name + " وجاري معالجته.");
+        window.location.href = "home1.html";
+    });
+</script>
+
+</body>
+</html>

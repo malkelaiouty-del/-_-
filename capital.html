@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل العاصمة الادارية الجديدة</title>
+    <style>
+        :root { 
+            --maincolor-red: #ce1126; 
+            --black-section: #000; 
+            --backG: #f4f4f4; 
+            --card-color: #ffffff;
+            --textColor: #050404;
+        }
+        
+        body { 
+            font-family: 'Segoe UI', sans-serif; 
+            margin: 0; 
+            background: var(--backG); 
+            color: var(--textColor);
+            line-height: 1.8; 
+        }
+
+        .hero { 
+            background: var(--black-section); 
+            color: white; 
+            padding: 60px 20px; 
+            text-align: center; 
+            border-bottom: 5px solid var(--maincolor-red); 
+        }
+
+        .container { 
+            max-width: 800px; 
+            margin: -40px auto 50px; 
+            background: var(--card-color); 
+            padding: 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+        }
+        
+        .back-btn { 
+            display: inline-block; 
+            background: var(--maincolor-red); 
+            color: white; 
+            padding: 10px 20px; 
+            text-decoration: none; 
+            border-radius: 8px; 
+            margin-bottom: 20px; 
+            font-weight: bold; 
+            transition: 0.3s; 
+        }
+        .back-btn:hover { background: #333; transform: scale(1.05); }
+
+        h1 { color: var(--maincolor-red); font-size: 2rem; }
+        
+        .main-img { 
+            width: 100%; 
+            border-radius: 15px; 
+            margin: 20px 0; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+        }
+        
+        .info-section { 
+            background: #fff5f5; 
+            border-right: 5px solid var(--maincolor-red); 
+            padding: 20px; 
+            border-radius: 10px; 
+            margin: 20px 0; 
+        }
+        
+        .features { list-style: none; padding: 0; }
+        .features li { 
+            background: var(--card-color); 
+            margin: 10px 0; 
+            padding: 15px; 
+            border-radius: 10px; 
+            border: 1px solid #eee; 
+            display: flex; 
+            align-items: center; 
+        }
+        .features li::before { content: "⭐"; margin-left: 10px; }
+
+        .video-box { 
+            position: relative; 
+            padding-bottom: 56.25%; 
+            height: 0; 
+            overflow: hidden; 
+            border-radius: 15px; 
+            margin-top: 30px; 
+        }
+        .video-box iframe { 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%; 
+        }
+        
+        footer { text-align: center; padding: 30px; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>تفاصيل العاصمة الإدارية الجديدة</h1>
+        <p>بناء المستقبل بأيدي المصريين</p>
+    </div>
+
+    <div class="container">
+        <a href="home1.html" class="back-btn">← العودة للرئيسية</a>
+        <h1 id="title">العاصمة الإدارية الجديدة</h1>
+        <div class="info-section">
+            <strong>عن المشروع:</strong>
+            <p id="description">أُنشئت العاصمة الإدارية للتخفيف من حدة الازدحام بمدينة القاهرة، ولتكون العاصمة الجديدة ومقر لحكم مصر بنهاية يونيو 2022، حيث سيتم نقل مقرات رئاسة الجمهورية، رئاسة الحكومة، مجلس النواب، مجلس الشيوخ، الوزارات، الهيئات والجهات الحكومية، وكذلك سفارات وقنصليات الدول الأجنبية، وستكون المركز المالي لمصر حيث يوجد بها حي المال والأعمال الذي سيضم المقرات والمكاتب الإقليمية لكبرى الشركات والبنوك المصرية والعالمية، تُقسم المدينة إدارياً إلى 20 حي ومنطقة مختلفة الاستخدامات، وستضم أيضاً على سبيل المثال مقر قيادة الدولة الاستراتيجي، مدينة الفنون والثقافة، مدينة مصر الدولية للألعاب الأولمبية، مدينة المعرفة، والنهر الأخضر الذي سيمتد لأكثر من 35 كم مما يجعله أكبر ستة أضعاف من سنترال بارك في مدينة نيويورك.</p>
+        </div>
+
+        <img src="https://thehouse-eg.com/wp-content/uploads/2021/03/%D8%A7%D9%84%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%A3%D9%8A%D9%82%D9%88%D9%86%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-The-Iconic-Tower-New-Capital-1-1536x864.jpg" alt="صورة المشروع" class="main-img">
+
+        <h3>أبرز نقاط القوة والتميز:</h3>
+        <ul class="features">
+            <li>توفير آلاف فرص العمل للشباب.</li>
+            <li>استخدام أحدث الوسائل التكنولوجية.</li>
+            <li>دعم الاقتصاد القومي المصري.</li>
+            <li>التحول نحو التنمية المستدامة.</li>
+            <li>بنية تحتية متطورة وأحياء سكنية عصرية ومرافق حديثة.</li>
+
+        </ul>
+        <p>لمعرفة المزيد عن المشروع يمكنكم زيارة الموقع الرسمي للمشروع من.<a href="https://www.bing.com/ck/a?!&&p=960d594fd02d83c872dee2044cfeb184b29038b7676658cd362b7ad17980a40aJmltdHM9MTc2OTU1ODQwMA&ptn=3&ver=2&hsh=4&fclid=12909dbd-9b1a-6afc-1e4c-8b1d9ac86b75&psq=%d9%85%d8%b4%d8%b1%d9%88%d8%b9+%d8%a7%d9%84%d8%b9%d8%a7%d8%b5%d9%85%d8%a9+%d8%a7%d9%84%d8%a7%d8%af%d8%a7%d8%b1%d9%8a%d8%a9+%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9&u=a1aHR0cHM6Ly93d3cucHJlc2lkZW5jeS5lZy9hci8lRDglQTclRDklODQlRDklODUlRDglQjQlRDglQTclRDglQjElRDklOEElRDglQjktJUQ4JUE3JUQ5JTg0JUQ5JTgyJUQ5JTg4JUQ5JTg1JUQ5JThBJUQ4JUE5LyVEOCVBQSVEOCVBRiVEOCVCNCVEOSU4QSVEOSU4Ni0lRDglQTclRDklODQlRDklODUlRDglQjElRDglQUQlRDklODQlRDglQTktJUQ4JUE3JUQ5JTg0JUQ4JUEzJUQ5JTg4JUQ5JTg0JUQ5JTg5LSVEOSU4NSVEOSU4Ni0lRDglQTclRDklODQlRDglQjklRDglQTclRDglQjUlRDklODUlRDglQTktJUQ4JUE3JUQ5JTg0JUQ4JUE1JUQ4JUFGJUQ4JUE3JUQ4JUIxJUQ5JThBJUQ4JUE5LSVEOCVBNyVEOSU4NCVEOCVBQyVEOCVBRiVEOSU4QSVEOCVBRiVEOCVBOS8"> هنا</a></p>
+
+
+        <h3>شاهد الفيديو التوضيحي:</h3>
+        <div class="video-box">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/7wYUf9MYP2o?si=39meTsy3HaWTP23q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <footer>
+        <p>مسابقة نعم نستطيع 2026 - إعداد الطالبة ملك محمد سلامه العيوطي - مدرسة اللوزي ث بنات بدمياط</p>
+    </footer>
+</body>
+</html>

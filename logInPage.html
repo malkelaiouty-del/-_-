@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title> الدخول والتسجيل</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f7f6;
+        }
+        .login-container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 350px;
+        }
+        .error-msg {
+            color: white;
+            background-color: #ff4d4d;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            display: none;
+            margin-bottom: 15px;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            outline: none;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #5a1119;  
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button#loginBtn { background-color: #007bff; }  
+        
+        .toggle-link {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .toggle-link span {
+            color: #007bff;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        #signupSection { display: none; }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    
+    <div id="loginSection">
+        <h2>تسجيل الدخول</h2>
+        <div id="loginError" class="error-msg"></div>
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="اسم المستخدم" required>
+            <input type="password" id="password" placeholder="كلمة المرور" required>
+            <button type="submit" id="loginBtn">دخول</button>
+        </form>
+        <div class="toggle-link">
+            ليس لديك حساب؟ <span onclick="showSignup()">إنشاء حساب جديد</span>
+        </div>
+    </div>
+
+    <div id="signupSection">
+        <h2>إنشاء حساب جديد</h2>
+        <form id="signupForm">
+            <input type="text" id="newName" placeholder="الاسم الكامل" required>
+            <input type="email" id="newEmail" placeholder="البريد الإلكتروني" required>
+            <input type="password" id="newPass" placeholder="كلمة المرور" required>
+            <button type="submit">تأكيد وإنشاء الحساب</button>
+        </form>
+        <div class="toggle-link">
+            لديك حساب بالفعل؟ <span onclick="showLogin()">رجوع لتسجيل الدخول</span>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    const loginSection = document.getElementById('loginSection');
+    const signupSection = document.getElementById('signupSection');
+    const loginError = document.getElementById('loginError');
+
+    function showSignup() {
+        loginSection.style.display = 'none';
+        signupSection.style.display = 'block';
+    }
+
+    function showLogin() {
+        signupSection.style.display = 'none';
+        loginSection.style.display = 'block';
+    }
+
+    // 1. كود تسجيل الدخول (Admin)
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const user = document.getElementById('username').value;
+        const pass = document.getElementById('password').value;
+
+        if (user === 'admin' && pass === '123') {
+            localStorage.setItem("user_name", "الأدمن"); 
+            window.location.href = "home1.html"; 
+        } else {
+            loginError.style.display = 'block';
+            loginError.innerHTML = "خطأ في البيانات.. هل تود <span onclick='showSignup()'>إنشاء حساب؟</span>";
+        }
+    });
+
+    // 2. كود إنشاء حساب جديد (حفظ الاسم والنقل فوراً)
+    document.getElementById('signupForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('newName').value;
+        
+        // حفظ الاسم في الذاكرة
+        localStorage.setItem("user_name", name);
+        
+        // الانتقال فوراً للصفحة الرئيسية
+        window.location.href = "home1.html"; 
+    });
+</script>
+</body>
+</html>
